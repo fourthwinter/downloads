@@ -1,0 +1,14 @@
+Fourth Winter - autumn landscape
+Adapted from the Arma 2 pbo files chernarus_Data, chernarus_Data_Layers, plants2_Tree, plants2_Bush, plants2_Plant and plants2_Clutter,
+(c) Bohemia Interactive a.s., published in the Arma 2 Licensed Data Pack under the Arma Public License Share Alike (APL-SA).
+Changes: the colours of leaves, grass, undergrowth, ground and satellite textures were repainted for autumn. Everything else is untouched.
+Terms: attribution, non-commercial, only for Arma games, share alike. This pack is under the same licence.
+The full text is in Arma_Public_License_Share_Alike.txt. Not an official product, not affiliated with Bohemia Interactive.
+
+Clothes (serenflow_common_v1)
+Models and textures adapted from characters_acr of Arma 2: Army of the Czech Republic, Copyright (c) Bohemia Interactive a.s.,
+from the Arma Licensed Data Pack. License: Arma Public License (APL), see Arma_Public_License.txt
+Changes: the uniforms were repainted for winter and the models point to the repainted textures.
+
+Ghillies, wind, loading screen (serenflow_autumn_v1, serenflow_common_v1): made for this project.
+The wind plays files that are already in the game.

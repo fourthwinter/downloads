@@ -1,0 +1,37 @@
+Fourth Winter - winter textures (test version)
+
+Unofficial, noncommercial fan project. Not made or endorsed by Bohemia Interactive or the DayZ Mod team.
+
+1. Ground, plants, roads, buildings, rocks (chernarus_*, plants2_*, Roads2, rev_roof_*, rev_rocks, rev_stonewall)
+   and the wrecks of misc and misc_e (rev_car_misc_*, rev_car_misc_e_*)
+   Modified versions of chernarus_Data, chernarus_Data_Layers, plants2_Tree, plants2_Bush, plants2_Plant and Roads2,
+   and texture folders of structures, buildings, buildings2, buildings2_Ind_CementWorks, rocks2, misc and misc_e,
+   all from the Arma Licensed Data Pack, Copyright (c) 2013 Bohemia Interactive a.s.
+   License of the original and of this version: Arma Public License Share Alike (APL-SA),
+   see Arma_Public_License_Share_Alike.txt
+
+2. Vehicles (rev_car_wheeled*)
+   Modified texture folders of wheeled, wheeled2 and wheeled_e from the Arma Licensed Data Pack,
+   Copyright (c) 2013 Bohemia Interactive a.s. License: Arma Public License (APL), see Arma_Public_License.txt
+
+3. Infected (rev_zeds)
+   Modified textures and models of characters2, characters_e and characters_w_baf, Copyright (c) Bohemia Interactive a.s.,
+   License: Arma Public License (APL), see Arma_Public_License.txt
+   Modified zombie faces and clothes of the DayZ Mod 1.9.0 (dayz, dayz_communityassets), Copyright (c) DayZ Mod team,
+   https://github.com/DayZMod/DayZ, License: DayZ Mod License Share-Alike (DML-SA),
+   https://www.bohemia.net/community/licenses/dayz-mod-license-share-alike
+
+Source of the data packs: https://community.bistudio.com/wiki/Arma_Licensed_Data_Pack
+Changes: ground and satellite textures repainted as snow, conifers snow-covered, roads and most roofs snow-covered,
+broadleaf trees and bushes made bare, small plants frosted, plant materials adjusted, rocks and stone walls snow-covered,
+house windows no longer lit, snow on wrecks and vehicles, frost and snow on the infected,
+large relief and gloss maps of roads, buildings and vehicles halved in size. Everything else is unchanged.
+
+4. Clothes (serenflow_common_v1)
+   Models and textures adapted from characters_acr of Arma 2: Army of the Czech Republic, Copyright (c) Bohemia Interactive a.s.,
+   from the Arma Licensed Data Pack. License: Arma Public License (APL), see Arma_Public_License.txt
+   Changes: the uniforms were repainted for winter and the models point to the repainted textures.
+
+5. Sounds, sky, footprints, frost (serenflow_winter_ambience_v1), ghillies and loading screen (serenflow_common_v1)
+   Made for this project. The overcast sky is adapted from the sky of Arma 2, Copyright (c) Bohemia Interactive a.s.
+   Snow footsteps: "Impact Sounds" by Kenney (kenney.nl), CC0 1.0, public domain. The wind plays files that are in the game.
